@@ -18,7 +18,7 @@ export default function AdminCreateAssignment() {
   }
 
   function toggleAll() {
-    setSelected((prev) => (allChecked ? [] : students.map((s) => s.id)));
+    setSelected(() => (allChecked ? [] : students.map((s) => s.id)));
   }
 
   async function onSubmit(e: React.FormEvent<HTMLFormElement>) {
